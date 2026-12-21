@@ -61,6 +61,7 @@ nav .home{padding:0 6px}nav .home svg{width:62px}
 @media(hover:hover){.cups li:hover{flex:1.9}}.cups li:focus-visible{flex:1.9}
 footer{--band:var(--cream);position:relative;background:var(--band);text-align:center;padding:clamp(40px,5vw,72px) 20px 48px}
 footer .bao{width:min(60vw,250px);margin:0 auto 10px}.thanks{font:700 1.9rem/1.2 "Baloo 2",sans-serif}.thanks .zh{color:var(--seal)}footer .word{margin:18px auto}footer p{font-size:1.2rem}footer small{display:block;margin-top:14px;font-size:1rem}
+.contact{display:flex;flex-direction:column;align-items:center;gap:18px;margin:6px 0 22px}.mail{color:var(--ink);font-weight:700;font-size:1.15rem;text-underline-offset:5px;padding:6px}.mail:hover{color:var(--seal)}
 @media(max-width:960px){
 .hero{grid-template-columns:1fr 1fr;height:auto;max-height:none;min-height:0}.pane{height:36svh}.mid{grid-column:1/-1;grid-row:2;padding:14px 20px 40px}
 .mid::before{right:0;left:0;top:-21px;bottom:auto;width:auto;height:22px;transform:none;background:radial-gradient(circle at 50% 100%,var(--cream) 21px,transparent 22px) 50% 0/44px 22px repeat-x}.mid::after{display:none}
@@ -69,5 +70,5 @@ footer .bao{width:min(60vw,250px);margin:0 auto 10px}.thanks{font:700 1.9rem/1.2
 .lead,.savory{grid-template-columns:1fr}.four{grid-template-columns:1fr 1fr}.savory .head{display:flex;align-items:center;gap:16px}.dump{width:46%;margin:0}
 .cups{display:grid;grid-template-columns:1fr 1fr 1fr;height:auto}.cups img{flex:none;aspect-ratio:4/5}}
 @media(max-width:620px){h3 .en{font-size:1.2rem}h3 .zh{font-size:1.25rem}.dish{border-radius:20px;padding-bottom:16px}.dish img{margin-bottom:12px}.dish h3,.dish p{padding:0 12px}.dish p{font-size:1rem;line-height:1.35}
-.rgrid{grid-template-columns:1fr}.cups{grid-template-columns:1fr 1fr}.cups li{border-radius:20px}.cups div{padding:12px;min-height:0}.cups .en{font-size:1.15rem}nav a{padding:12px 9px 9px;font-size:1.08rem}nav .home svg{width:52px}h2 .en{font-size:2.3rem}.steam{margin-inline:auto;width:210px}}
+.rgrid{grid-template-columns:1fr}.cups{grid-template-columns:1fr 1fr}.cups li{border-radius:20px}.cups div{padding:12px;min-height:0}.cups .en{font-size:1.15rem}nav{gap:0}nav a{padding:14px 7px 11px;font-size:1rem}nav .home{padding:0 4px}nav .home svg{width:44px}h2 .en{font-size:2.3rem}.steam{margin-inline:auto;width:210px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
